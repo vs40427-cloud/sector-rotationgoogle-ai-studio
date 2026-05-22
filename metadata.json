@@ -1,0 +1,6 @@
+{
+  "name": "AlphaRotation RRG",
+  "description": "A high-performance Relative Rotation Graph (RRG) chart for tracking sector momentum and strength. Features interactive trails, playback animation, and multi-market support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

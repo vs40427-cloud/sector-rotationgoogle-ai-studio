@@ -1,0 +1,37 @@
+{
+  "entities": {
+    "SystemConfig": {
+      "title": "System Configuration",
+      "description": "Global settings including admin credentials",
+      "type": "object",
+      "properties": {
+        "adminPassword": {
+          "type": "string",
+          "description": "Hashed or plain password for admin access"
+        }
+      },
+      "required": ["adminPassword"]
+    },
+    "User": {
+      "title": "User Profile",
+      "description": "Metadata about registered users",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "lastLogin": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/system/config": {
+      "schema": "SystemConfig",
+      "description": "Core system settings"
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Individual user records"
+    }
+  }
+}
